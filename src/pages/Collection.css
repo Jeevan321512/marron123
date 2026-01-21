@@ -1,0 +1,21 @@
+.collection {
+  display: flex;
+  padding: 30px;
+}
+
+.products-section {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+  margin-left: 360px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+  padding: 10px;
+}
+
+.sort{
+  margin-left: 1100px;
+  gap: 10px;
+}

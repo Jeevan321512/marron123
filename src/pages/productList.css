@@ -1,0 +1,15 @@
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.product-card {
+  text-decoration: none;
+  color: black;
+}
+
+.product-card img {
+  width: 100%;
+}

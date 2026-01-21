@@ -1,0 +1,48 @@
+.product-details {
+  display: flex;
+  gap: 50px;
+  padding: 40px;
+}
+
+.product-images {
+  width: 55%;
+}
+
+.main-image {
+  width: 100%;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbnails img {
+  width: 70px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.product-info {
+  width: 45%;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+}
+
+.buy-now {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #8b2c1c;
+  color: white;
+}

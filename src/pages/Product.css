@@ -1,0 +1,115 @@
+.product-page {
+  display: flex;
+  gap: 50px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-images {
+  flex: 1;
+}
+
+.main-image {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbnails img {
+  width: 70px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.discount {
+  background: #000;
+  color: #fff;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.price {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.mrp {
+  text-decoration: line-through;
+  color: gray;
+  margin-left: 10px;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+}
+
+.add-cart {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.buy-now {
+  width: 100%;
+  padding: 12px;
+  background: brown;
+  color: white;
+  border: none;
+}
+
+.accordion details {
+  margin-top: 15px;
+}
+
+.save-badge {
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.offer-box {
+  border: 1px dashed #ddd;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.offer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.coupon {
+  border: 1px dashed red;
+  padding: 2px 6px;
+  color: red;
+}
+
+.personalization label {
+  display: block;
+  margin-top: 5px;
+}
+
+.wishlist {
+  margin-top: 10px;
+  cursor: pointer;
+}
